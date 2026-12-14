@@ -1,0 +1,4025 @@
+fileFormatVersion: 2
+guid: 96ac4313986f1064aa9a8bf68f38c7e4
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: How2dev_Logo_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f0c310b93dde0a42916c46f06483a1a
+      internalID: 123086804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11872088606f2444b51f984931965d2
+      internalID: 446926519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7909fa861539a14595a2ee52ce586cb
+      internalID: 122351887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3f72188941e0184aae1b3c9ac6c989a
+      internalID: -1376083685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_4
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3de4482609d6948a69a5d472248348
+      internalID: -405607832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_5
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa1158c3ec53bd84d946a378fee3187f
+      internalID: 465093122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_6
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc07b4973deef944aa436948ad193eff
+      internalID: 1168552916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_7
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89dfc7a652af0e42ae7b1076117388c
+      internalID: -284924149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_8
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c192b7c34caa1ad4e814d2d3ac8994e0
+      internalID: -1882973052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_9
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac6f93bb57e9754b8cd1e00fb30c729
+      internalID: -1962265336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_10
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 979
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8cacea50c71e32409ca06e4c184ea92
+      internalID: 79714845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_11
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 508c830165d7a07449c81a6fe8b3a905
+      internalID: -1528308803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_12
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ae1cb591ee2e39408c2ebfe4b3aa594
+      internalID: -1370572256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_13
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b77d5ca3216a4284ebf0256511da56d9
+      internalID: -111439334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_14
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48706b26543f6e8418d32185ec43355f
+      internalID: 2002920898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_15
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d05fd253f900cf64a83d375f16ea1d17
+      internalID: 63099205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_16
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dd3251476c001a4fa3ba1ca06c0758a
+      internalID: -830232015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_17
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85256b98afd5c6f469ed84b5564a9fd4
+      internalID: 1542830329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_18
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c7d6d5cd0111234382f53a23a431e63
+      internalID: -444048265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_19
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc119f4aa70ef1148919798f79cb58b6
+      internalID: -2145461068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_20
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1381a47229aafb4793efc0d2cc52776
+      internalID: -1199118678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_21
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 915
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3f45ed38abd23844b54f53b62971714
+      internalID: -348925451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_22
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab3702f220f229b4ebbad91e5c3fd6e6
+      internalID: 726055027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab5cdb94422a1043b257d3a883c1c2c
+      internalID: 704642056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_24
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439d54a4de294e94b89291b43397dbcd
+      internalID: 1106411157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_25
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68dd14d87110b5041bdead85c35f9b95
+      internalID: -1248744040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_26
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6876d447af1bf4e47bffc1fd602dca6f
+      internalID: 127360881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_27
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2be57b027cca3aa48848d1b42c151f24
+      internalID: -239167313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_28
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de162f26e6f8d984abba6f75cbbb9e8d
+      internalID: -115688015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_29
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42cf39052167fb34a8bc5e1b898e0ceb
+      internalID: -1164310740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_30
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dfc8e6508ec75845a181d2bbc8a1f3b
+      internalID: -1970161527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_31
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de142448adbaf84cac251d639689d42
+      internalID: -700586720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_32
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 851
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153851dd5575647498ea0e6d5b77aa70
+      internalID: 781432600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_33
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e76f13daecca0dd4daebf8d0c3b895a0
+      internalID: 1732696925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_34
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c7f6f10fbbd9754da84f2c48cbdd43f
+      internalID: -356681388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_35
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e232b84cb6a074247aecf71f5b9c7be7
+      internalID: -499497581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_36
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdf4c3e222cfc2d4dbac19afb8ff7c32
+      internalID: 864462724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_37
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4dc6f8d34ceb0469b83c54be68db73
+      internalID: -418502200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_38
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2578b4cf97ac8d94eadabe17e955d62d
+      internalID: 7809627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_39
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a022bb6469e9cc141aa9e891edacc4d8
+      internalID: -595032769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_40
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24ae734e162f61f438481a186583d219
+      internalID: -311262310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_41
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ebce7af5864da446ac80741f60d638b
+      internalID: 562861923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_42
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd602903b085e84ab5c4f0c7f767eca
+      internalID: -80249846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_43
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 787
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fed0778b5495f841b51439635b46782
+      internalID: 894374208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_44
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8af1f9ac6ddb14aa2f2881d2001c37
+      internalID: 1566513592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_45
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 347d73c59bdbf874fb6ae03dd6b66d9d
+      internalID: -772288824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_46
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb696d602516a0541b5e48768001ea9e
+      internalID: 1985161508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_47
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36dceb250ae53184b82bc2563ce3b458
+      internalID: -1838892813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_48
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9251cee7f328084c87912c2a424428f
+      internalID: -252924290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_49
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ad0de964fc00341bf210eca60fe657
+      internalID: -1308075093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_50
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b4062b260ddac4d8a6674656fd11e3
+      internalID: -1156690521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_51
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd16b5e9300feb74cbd29e71c51d444c
+      internalID: -277031153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_52
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cf1f7ab8ddc78d4ca25b245fb87b940
+      internalID: 811160961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_53
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5de9be1d2af42c438410ba3bfc7ef1f
+      internalID: 958077191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_54
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 723
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721f4ad422ed0a94bbcefdef083e7b1b
+      internalID: 618960934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_55
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c08f6c0570e141341a64c5e5d29d68fa
+      internalID: 825780939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_56
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da92ceede319bf846add6c62f3cd6e00
+      internalID: 570092278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_57
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec341d066a3fb244a882e997062d527
+      internalID: 432940134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_58
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7034d5dcceabe014485538e7f35a24b7
+      internalID: -1972806852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_59
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5501c33644ee8814e9c1c8403dd35f9c
+      internalID: -1949928432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_60
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3bcfa129df51f43b571fd479a01f10
+      internalID: -854014115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_61
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f981db90c2a004d9adc34b3e9ea19b
+      internalID: -1006940417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_62
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6e6fe9a3087ee408bba92674e255d9
+      internalID: 399913863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_63
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 647245f51692d334cb6df9018c90dcf6
+      internalID: -1734123557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_64
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d886e9d1c5748bf428dca4f5d289a126
+      internalID: 469915514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_65
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 659
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b589b116fabb71a4f97a3f958384da4f
+      internalID: 1037173019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_66
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0de21792c86416448aa9cdd76f132a58
+      internalID: -612389118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_67
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15f5fd3f9cd6e334aa9af0ba77912ae0
+      internalID: 1947918945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_68
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49659026a9e34214285d19c2b96fab77
+      internalID: -1723644241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_69
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f6332540ee7dc4692473e268d66318
+      internalID: -479144013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_70
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65c2eeb0eca7d294faa792f00e06d313
+      internalID: 193904531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_71
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebbbb48b1a4b4d2468a4795a27f7591d
+      internalID: -536566197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_72
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fcfaf889c60e214e9b92bc18d42dbe4
+      internalID: 187012135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_73
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b23a71240b1a0fc49aaa2d27590c9438
+      internalID: -105198873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_74
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26f87859283ee5841befc7c770cd2011
+      internalID: -2012762350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_75
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e98de2729ecf6c840a4c81b5b42aabd5
+      internalID: 708424172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_76
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 595
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fd662e046724224897b766206a24458
+      internalID: 1801356465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_77
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b5f635c6e1df1448f82527f031c8cf
+      internalID: 2078294773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_78
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20f7060138834a74da9d3ab39f3a5aa7
+      internalID: -1685226959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_79
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ce9c868150a14c4fa506ac8371bd9d8
+      internalID: -885418758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_80
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ff11dbf305088b44ae8cabea5afb976
+      internalID: 45654860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_81
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e74aacf742e1846ba51a3a2e2be73f
+      internalID: 1308839288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_82
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2347fc354770a6046a87b387befdac95
+      internalID: -463877717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_83
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e7656bbfc59f94a8280340fed5dcbd
+      internalID: -170904948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_84
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f7881416d56454689a6f9ec34137e6
+      internalID: -2108684298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_85
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d4274fefe8642f4a94f6b207bc2d108
+      internalID: 1669563466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_86
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d09b668156d91264f9cdc24366aae01d
+      internalID: 207786625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_87
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 531
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7846eef7f915c7c46b6449c081e8d2f5
+      internalID: 1763473730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_88
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b13311638031c9a4896c91092eb68af6
+      internalID: 775239989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_89
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a8932b2d923f7a41986044702fb7bc3
+      internalID: -945515367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_90
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8fae86991a7498449745ac6f4bb853d
+      internalID: 645778817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_91
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33225c058547b264080d0e10802e76c7
+      internalID: -1240610385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_92
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dca115eceeb2a19499a7f486a155c650
+      internalID: -1179291840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_93
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b666dd3bc9f85479254c695bf0012c
+      internalID: -761681415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_94
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7890b3728c8bab24880269645bcd1c84
+      internalID: -1859566266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_95
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aecc3710a74f3554fb8218caf72244a0
+      internalID: -1399037532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_96
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a25909023c7b464b974acc4fac60ca1
+      internalID: 2059481363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_97
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 172ba32b624653e48b03784c42fdfdde
+      internalID: 116889247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_98
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 467
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7abbe75ba7620243a1867200641f5b4
+      internalID: -422115403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_99
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1d53e5205944ce46ab73b4c0eff3670
+      internalID: -891856831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_100
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed0d1bf998f48fa4eac0f02fdc1449c3
+      internalID: -938066556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_101
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b426824dffa5142b5cca3a31c1ec9b
+      internalID: 2070505348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_102
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70eb50e29fc47ee47a54798a7b5f85f8
+      internalID: 828627022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_103
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824ddc6b715783042a95087ea4237f9b
+      internalID: -1373192649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_104
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbe12e7447883f4ba0866e4cd8d9ece
+      internalID: -452400708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_105
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e95ea63db89bb41a627cc01d510a58
+      internalID: -2012873747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_106
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49a4dc3e85664b4429fd919db0e6703f
+      internalID: 1598853549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_107
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbfa2a9bca15ca546a18c174a5ae0f17
+      internalID: 1033431060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_108
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 530198f2d1ce5f7498961339e1467eeb
+      internalID: 816589743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_109
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 403
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abe2cab3e5fff6e40b44944056ec7ce7
+      internalID: -1555235719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_110
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a79c23373c5c54fb671e4a768651ed
+      internalID: 1905092874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_111
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3675aa11e30383e4b996f0ff58485e05
+      internalID: -1097795869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_112
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb9564f0513ce64a9dbc370eb8c1170
+      internalID: 1828482805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_113
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69e28e881ec0c2242a72ca8c0cdcb8d5
+      internalID: 480943965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_114
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9be1a9a8108ae47a2575d042a30fcf
+      internalID: -73526146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_115
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb22613625567b44a4885c47687097d
+      internalID: -991209603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_116
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68a9d188d9e2fcf4b973e49f88393e9a
+      internalID: 1270660020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_117
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5fcd50c044287c4fa66be57a16de483
+      internalID: 564776418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_118
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd3b522ab5d87b46be1de243e4078d3
+      internalID: -914827513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_119
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd46c081630b7cf4ca1a443b5af0ca8c
+      internalID: -685068922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_120
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 339
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 442449f7dd8e9af4f9b8fd88fb5d29b8
+      internalID: -792516163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_121
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b38e6b9ba9e3f449a9f85aec5142153
+      internalID: -183360919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_122
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb3b5c538e0bf34eb85fb73881639cc
+      internalID: 817720766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_123
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4677ff761bf95e54c8a117726306d447
+      internalID: 103214911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_124
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03f0f11247623e5468bd71c45452587e
+      internalID: -201191601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_125
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e292238e1f9ca74e8e926524f862aab
+      internalID: 1740026514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_126
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95f852f1a6e76f48bbd78838785e987
+      internalID: -1333875611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_127
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5abda981df1efc4fb8cdfb1ab271ed2
+      internalID: -1837545282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_128
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b79334f9e624354eba3b3265ffa3bb4
+      internalID: 1500680199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_129
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 894513fba9648094babf8ff3ee4a319e
+      internalID: 1625145523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_130
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01bbe053fcb2013468bb4c63c675fcfd
+      internalID: -833612419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_131
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 275
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4cf7727847495469b7a6d4f341e255
+      internalID: 1629832042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_132
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5e5d07e53b74f6409f5446a439ac4fc
+      internalID: 1086616623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_133
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee89b99aff6f4d498bd789c03e5f9b1
+      internalID: 1182731717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_134
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa7f8f841674b9542a85e39b4b163b09
+      internalID: 1134972213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_135
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f96d46cdf916347be4d15cf6998cb6
+      internalID: 1376310287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_136
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 642cd27204ea19e40a1d9429f637f9fa
+      internalID: -2016847183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_137
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aac1e6719b1e97f4681ee5601707ee48
+      internalID: 1980376180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_138
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9ab5ed09761f3468e22ced2fc01c60
+      internalID: -90755886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_139
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5091156999beb6d49841d051ef05e694
+      internalID: -2010943421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_140
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae28354c3b909134ea8ef428bd554f79
+      internalID: 242290892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_141
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80145693082850f45a7cf2fb5d7b9f41
+      internalID: -856964644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_142
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 211
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1233ef193ac81944ea209d48d350f2a6
+      internalID: 117552773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_143
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d0276b776142474e81fe40836aa0f5a
+      internalID: -1299780369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_144
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c3500070d38b64998d3086fa491898
+      internalID: -66787017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_145
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 951110c2151c89142aa9c89153163443
+      internalID: -1994053733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_146
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2e404371f4eda46b587d821955f51d
+      internalID: 1857795431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_147
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04a921821a71741419cbb28fcd987dce
+      internalID: 1449454480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_148
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce94f458fe9e5aa4f95f6683ebd9a067
+      internalID: -1704840842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_149
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b12a8b6cf9ac4c4890f9a52c7f4a1c6
+      internalID: 1088148417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_150
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6219ca4f7845bf54392ccd47068f774f
+      internalID: 1665221614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_151
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996bf0a5cc4e70246b0b19dc37fe54b3
+      internalID: 1867384340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_152
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df0bbd7aa32279847b6f0a3e8e6ddc22
+      internalID: 1722078616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_153
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 147
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e6a583c4b7847944aba8d01506dd695
+      internalID: -838105922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_154
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e7a057c1739ec4a90e02b0f1714908
+      internalID: 367535251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_155
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79333e2766d5b2240be08975c05273c2
+      internalID: -1759953783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_156
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0557630675e569d449ddc6363425b047
+      internalID: -2073720960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_157
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88d8fe989e173e4fb36b486a7820374
+      internalID: 1706783264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_158
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c5545e05ce3f3540a9a0e30f84859d5
+      internalID: 1876954294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_159
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c0ce6cacb632f24787d22daa9f77bdd
+      internalID: -1865428651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_160
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aff4db65f998ea4596ad5a95243135f
+      internalID: -105758508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_161
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27b06b9dc47eb7442994d4e713605503
+      internalID: -89963875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_162
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 759e9c35035272344b9bf3229bb554c7
+      internalID: -1752393450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_163
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a372922a9333f7046a4e25badf90aee7
+      internalID: -17926616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_164
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 83
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040e553a9382c6d439484b361a1818d3
+      internalID: -1403869153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_165
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424ac65e14ff258419b7b93e95c445d8
+      internalID: 1222179545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_166
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a0076ab6d2e22643ae9dae09eb4428b
+      internalID: -1292199547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_167
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c66b8e22cb98915428a3bfff322bf07b
+      internalID: -395490439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_168
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e2ccb53fd5d6d499748bd922c91bc6
+      internalID: -1344113778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_169
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36359bb30e94d6f4d910ec248987a13e
+      internalID: 506372982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_170
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c64c5e521f2cb45a106e3aedef77c9
+      internalID: -233801657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_171
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e4475e98fb6834684b567b03be2e15
+      internalID: -846647838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_172
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf77282b90ec144480206588a00d38d
+      internalID: 1766587182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_173
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec0a9230bf23714784e4b26a572a71e
+      internalID: 1383319497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_174
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb842a12451b1f46b4f5d8feb8dcdf5
+      internalID: 1581908912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: How2dev_Logo_175
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 19
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76da674da58f17459974868001fe0dc
+      internalID: 1769212477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      How2dev_Logo_0: 123086804
+      How2dev_Logo_1: 446926519
+      How2dev_Logo_10: 79714845
+      How2dev_Logo_100: -938066556
+      How2dev_Logo_101: 2070505348
+      How2dev_Logo_102: 828627022
+      How2dev_Logo_103: -1373192649
+      How2dev_Logo_104: -452400708
+      How2dev_Logo_105: -2012873747
+      How2dev_Logo_106: 1598853549
+      How2dev_Logo_107: 1033431060
+      How2dev_Logo_108: 816589743
+      How2dev_Logo_109: -1555235719
+      How2dev_Logo_11: -1528308803
+      How2dev_Logo_110: 1905092874
+      How2dev_Logo_111: -1097795869
+      How2dev_Logo_112: 1828482805
+      How2dev_Logo_113: 480943965
+      How2dev_Logo_114: -73526146
+      How2dev_Logo_115: -991209603
+      How2dev_Logo_116: 1270660020
+      How2dev_Logo_117: 564776418
+      How2dev_Logo_118: -914827513
+      How2dev_Logo_119: -685068922
+      How2dev_Logo_12: -1370572256
+      How2dev_Logo_120: -792516163
+      How2dev_Logo_121: -183360919
+      How2dev_Logo_122: 817720766
+      How2dev_Logo_123: 103214911
+      How2dev_Logo_124: -201191601
+      How2dev_Logo_125: 1740026514
+      How2dev_Logo_126: -1333875611
+      How2dev_Logo_127: -1837545282
+      How2dev_Logo_128: 1500680199
+      How2dev_Logo_129: 1625145523
+      How2dev_Logo_13: -111439334
+      How2dev_Logo_130: -833612419
+      How2dev_Logo_131: 1629832042
+      How2dev_Logo_132: 1086616623
+      How2dev_Logo_133: 1182731717
+      How2dev_Logo_134: 1134972213
+      How2dev_Logo_135: 1376310287
+      How2dev_Logo_136: -2016847183
+      How2dev_Logo_137: 1980376180
+      How2dev_Logo_138: -90755886
+      How2dev_Logo_139: -2010943421
+      How2dev_Logo_14: 2002920898
+      How2dev_Logo_140: 242290892
+      How2dev_Logo_141: -856964644
+      How2dev_Logo_142: 117552773
+      How2dev_Logo_143: -1299780369
+      How2dev_Logo_144: -66787017
+      How2dev_Logo_145: -1994053733
+      How2dev_Logo_146: 1857795431
+      How2dev_Logo_147: 1449454480
+      How2dev_Logo_148: -1704840842
+      How2dev_Logo_149: 1088148417
+      How2dev_Logo_15: 63099205
+      How2dev_Logo_150: 1665221614
+      How2dev_Logo_151: 1867384340
+      How2dev_Logo_152: 1722078616
+      How2dev_Logo_153: -838105922
+      How2dev_Logo_154: 367535251
+      How2dev_Logo_155: -1759953783
+      How2dev_Logo_156: -2073720960
+      How2dev_Logo_157: 1706783264
+      How2dev_Logo_158: 1876954294
+      How2dev_Logo_159: -1865428651
+      How2dev_Logo_16: -830232015
+      How2dev_Logo_160: -105758508
+      How2dev_Logo_161: -89963875
+      How2dev_Logo_162: -1752393450
+      How2dev_Logo_163: -17926616
+      How2dev_Logo_164: -1403869153
+      How2dev_Logo_165: 1222179545
+      How2dev_Logo_166: -1292199547
+      How2dev_Logo_167: -395490439
+      How2dev_Logo_168: -1344113778
+      How2dev_Logo_169: 506372982
+      How2dev_Logo_17: 1542830329
+      How2dev_Logo_170: -233801657
+      How2dev_Logo_171: -846647838
+      How2dev_Logo_172: 1766587182
+      How2dev_Logo_173: 1383319497
+      How2dev_Logo_174: 1581908912
+      How2dev_Logo_175: 1769212477
+      How2dev_Logo_18: -444048265
+      How2dev_Logo_19: -2145461068
+      How2dev_Logo_2: 122351887
+      How2dev_Logo_20: -1199118678
+      How2dev_Logo_21: -348925451
+      How2dev_Logo_22: 726055027
+      How2dev_Logo_23: 704642056
+      How2dev_Logo_24: 1106411157
+      How2dev_Logo_25: -1248744040
+      How2dev_Logo_26: 127360881
+      How2dev_Logo_27: -239167313
+      How2dev_Logo_28: -115688015
+      How2dev_Logo_29: -1164310740
+      How2dev_Logo_3: -1376083685
+      How2dev_Logo_30: -1970161527
+      How2dev_Logo_31: -700586720
+      How2dev_Logo_32: 781432600
+      How2dev_Logo_33: 1732696925
+      How2dev_Logo_34: -356681388
+      How2dev_Logo_35: -499497581
+      How2dev_Logo_36: 864462724
+      How2dev_Logo_37: -418502200
+      How2dev_Logo_38: 7809627
+      How2dev_Logo_39: -595032769
+      How2dev_Logo_4: -405607832
+      How2dev_Logo_40: -311262310
+      How2dev_Logo_41: 562861923
+      How2dev_Logo_42: -80249846
+      How2dev_Logo_43: 894374208
+      How2dev_Logo_44: 1566513592
+      How2dev_Logo_45: -772288824
+      How2dev_Logo_46: 1985161508
+      How2dev_Logo_47: -1838892813
+      How2dev_Logo_48: -252924290
+      How2dev_Logo_49: -1308075093
+      How2dev_Logo_5: 465093122
+      How2dev_Logo_50: -1156690521
+      How2dev_Logo_51: -277031153
+      How2dev_Logo_52: 811160961
+      How2dev_Logo_53: 958077191
+      How2dev_Logo_54: 618960934
+      How2dev_Logo_55: 825780939
+      How2dev_Logo_56: 570092278
+      How2dev_Logo_57: 432940134
+      How2dev_Logo_58: -1972806852
+      How2dev_Logo_59: -1949928432
+      How2dev_Logo_6: 1168552916
+      How2dev_Logo_60: -854014115
+      How2dev_Logo_61: -1006940417
+      How2dev_Logo_62: 399913863
+      How2dev_Logo_63: -1734123557
+      How2dev_Logo_64: 469915514
+      How2dev_Logo_65: 1037173019
+      How2dev_Logo_66: -612389118
+      How2dev_Logo_67: 1947918945
+      How2dev_Logo_68: -1723644241
+      How2dev_Logo_69: -479144013
+      How2dev_Logo_7: -284924149
+      How2dev_Logo_70: 193904531
+      How2dev_Logo_71: -536566197
+      How2dev_Logo_72: 187012135
+      How2dev_Logo_73: -105198873
+      How2dev_Logo_74: -2012762350
+      How2dev_Logo_75: 708424172
+      How2dev_Logo_76: 1801356465
+      How2dev_Logo_77: 2078294773
+      How2dev_Logo_78: -1685226959
+      How2dev_Logo_79: -885418758
+      How2dev_Logo_8: -1882973052
+      How2dev_Logo_80: 45654860
+      How2dev_Logo_81: 1308839288
+      How2dev_Logo_82: -463877717
+      How2dev_Logo_83: -170904948
+      How2dev_Logo_84: -2108684298
+      How2dev_Logo_85: 1669563466
+      How2dev_Logo_86: 207786625
+      How2dev_Logo_87: 1763473730
+      How2dev_Logo_88: 775239989
+      How2dev_Logo_89: -945515367
+      How2dev_Logo_9: -1962265336
+      How2dev_Logo_90: 645778817
+      How2dev_Logo_91: -1240610385
+      How2dev_Logo_92: -1179291840
+      How2dev_Logo_93: -761681415
+      How2dev_Logo_94: -1859566266
+      How2dev_Logo_95: -1399037532
+      How2dev_Logo_96: 2059481363
+      How2dev_Logo_97: 116889247
+      How2dev_Logo_98: -422115403
+      How2dev_Logo_99: -891856831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
