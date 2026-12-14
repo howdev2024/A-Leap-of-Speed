@@ -1,4 +1,4 @@
-Project: A Leap of Speed
+Project: A Leap of Speed.
 Itch.io link: https://howdev.itch.io/a-leap-of-speed
 
 This is a game submission to The MFG Gambler's Jam. It is about a samurai with a spinning propeller thingy as a sword, he's on a quest to learn how to be as fast as possible.
